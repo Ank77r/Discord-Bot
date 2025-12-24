@@ -318,6 +318,10 @@ async def show_leaderboard(ctx, fixture_name: str):
         embed.add_field(name="Byes to Round 2", value=byes_text, inline=False)
         await ctx.send(embed=embed)
 
+@bot.command(name='info')
+async def tournament_info(ctx):
+    info = "tournament info"
+
 # --- UNCHANGED COMMANDS ---
 @bot.command(name="summary")
 async def tournament_summary(ctx):
